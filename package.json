@@ -45,7 +45,7 @@
     "file-loader": "^6.2.0",
     "graphql": "^15.6.0",
     "html-webpack-plugin": "^4.0.0",
-    "http-proxy-middleware": "^1.0.6",
+    "http-proxy-middleware": "^4.2.2",
     "ityped": "^1.0.3",
     "json-graphql-server": "^2.3.1",
     "lodash": "^4.17.21",
